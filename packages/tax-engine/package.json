@@ -13,8 +13,8 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "@types/node": "^22.10.0"
+    "@types/node": "^22.20.8"
   }
 }
